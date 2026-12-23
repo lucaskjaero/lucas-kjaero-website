@@ -38,7 +38,7 @@
     "astro-icon": "^1.2.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "html-entities": "^2.6.0",
+    "html-entities": "^2.6.1",
     "lucide-react": "^1.60.0",
     "radix-ui": "^1.8.1",
     "react": "19.2.5",
